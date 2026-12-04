@@ -1,23 +1,4 @@
 Package: vn.roza.app
-Version: 1.6.6
-Architecture: iphoneos-arm
-Maintainer: Roza
-Installed-Size: 8632
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/vn.roza.app_1.6.6_iphoneos-arm.deb
-Size: 4719294
-MD5sum: d53110d84edbba9343b55ff44ceb5400
-SHA1: a7b2a0dad221fba5adbf2903eb1169c9fb3ecb68
-SHA256: 74022cc23ce1308231f04656e647d45705e7f81fbde56bac907cd377c35ab86a
-Section: Social
-Description: Nhan tin Zalo tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dang nhap nhu Zalo Web).
-Author: Roza
-Icon: file:///Applications/Roza.app/Icon@2x.png
-Name: Roza
-Depiction: https://itovn.github.io/Roza/cydia/depiction.html
-Homepage: https://itovn.github.io/Roza/
-
-Package: vn.roza.app
 Version: 1.6.7
 Architecture: iphoneos-arm
 Maintainer: Roza
@@ -47,6 +28,25 @@ Size: 4723414
 MD5sum: 9f7badae73ed399301defa0e22fa2809
 SHA1: b4b4673aa71a0da1782fd9fd58923549389bbc8d
 SHA256: ee28bab3f07f0343ef7882c201f79c793d784528fe713a143b4b1b74e006ea70
+Section: Social
+Description: Nhan tin Zalo tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dang nhap nhu Zalo Web).
+Author: Roza
+Icon: file:///Applications/Roza.app/Icon@2x.png
+Name: Roza
+Depiction: https://itovn.github.io/Roza/cydia/depiction.html
+Homepage: https://itovn.github.io/Roza/
+
+Package: vn.roza.app
+Version: 1.7.0
+Architecture: iphoneos-arm
+Maintainer: Roza
+Installed-Size: 8664
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/vn.roza.app_1.7.0_iphoneos-arm.deb
+Size: 4739828
+MD5sum: 6c4f5802c6d7ee6efcaccbb2307be066
+SHA1: f02e4633d0cf1882ad57bf37359ae9d263b25c05
+SHA256: 62110582740a75286a5f9302023533f07f505b24d44ca146b690735810a6f843
 Section: Social
 Description: Nhan tin Zalo tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dang nhap nhu Zalo Web).
 Author: Roza
