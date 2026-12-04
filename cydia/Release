@@ -7,10 +7,10 @@ Architectures: iphoneos-arm
 Components: main
 Description: Roza - Zalo cho iPhone / iPad iOS 5 / iOS 6 da jailbreak - https://itovn.github.io/Roza/
 MD5Sum:
- 231f22842ded8e3a70f71609483d0e28 2019 Packages
- 832f38f7f36755a640ce8b31c9506fbc 701 Packages.gz
- b182f325856a24c4557c56dcdf4fe8a5 856 Packages.bz2
+ dbbe3dbee32eced717fc0a90088073f8 2019 Packages
+ ebe89f215b0fa0d1c757c5ebfa33b40e 706 Packages.gz
+ efbd0a09f1d9403d9bb180a4aa998c66 840 Packages.bz2
 SHA256:
- 8988ad1aa53a4d3e9046587c08e70e2b9a76afd3dcc2ef9df06d7039660ff19b 2019 Packages
- 6ca2d3f6519c229ecaa14752ff858c889148a8a0b2a3ee9bc1961e1f1ce2e101 701 Packages.gz
- a6fb7c70098361417ec77217626493520a97044b28035d4359251372151c37af 856 Packages.bz2
+ ddc0c83c34c329410e69376cf35b86555b25d6d3c86abe04784c31d1e2cd7704 2019 Packages
+ 4ef1dcff593acabbbdec91c4312ad6c341a2c8ebd4cb225fe37e3e50503c0f6f 706 Packages.gz
+ 2f15061babd28747e86e41095b95499739e34b3b4e1f5c9b31f691ad659caf38 840 Packages.bz2
